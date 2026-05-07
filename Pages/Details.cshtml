@@ -1,0 +1,23 @@
+@page "{id:int}"
+@model AdvancedRazorApp.Pages.DetailsModel
+@{
+    ViewData["Title"] = "Product Details";
+}
+
+<h1>Product Details</h1>
+
+@if (Model.DisplayProduct != null)
+{
+    <div style="border: 2px solid green; padding: 20px;">
+        <h2>@Model.DisplayProduct.Name</h2>
+        <p><strong>Description:</strong> @Model.DisplayProduct.Description</p>
+        <p><strong>Product ID:</strong> @Model.DisplayProduct.ProductID</p>
+    </div>
+}
+else
+{
+    <p style="color: red;">Product not found!</p>
+}
+
+<br/>
+<a href="/Products">⬅ Back to Products</a>

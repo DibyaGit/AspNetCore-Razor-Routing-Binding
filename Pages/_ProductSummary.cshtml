@@ -1,0 +1,14 @@
+@model AdvancedRazorApp.Models.Product
+
+<li style="margin-bottom: 10px;">
+    <strong>@Model.Name</strong> - @Model.Description
+    <br />
+    Categories: 
+    @foreach (var cat in Model.Categories)
+    {
+        <span style="background-color: #eee; padding: 2px 5px; margin-right: 5px;">@cat.Name</span>
+    }
+    <br />
+    <a href="/Details/@Model.ProductID" style="color: blue;">View Details</a>
+</li>
+<br />
